@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8"> <!-- document encoding -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- responsive -->
+    <title>Mood Mirror - Daily Mood Checker</title>
+    <link rel="stylesheet" href="style.css"> <!-- site styles -->
+</head>
+<body>
+    <div class="container">
+        <h1>Mood Mirror</h1>
+        <div class="theme-toggle">
+            <button id="toggle-theme">🌙 Dark Mode</button>
+        </div>
+        <div class="music-controls">
+            <label for="volume-control">🔊 Volume:</label>
+            <input type="range" id="volume-control" min="0" max="1" step="0.05" value="0.5">
+            <button id="stop-music">⏹ Stop Music</button>
+        </div>
+        <p>Select your current mood:</p>
+        <div class="mood-buttons">
+            <button data-mood="happy">😊 Happy</button>
+            <button data-mood="sad">😢 Sad</button>
+            <button data-mood="angry">😡 Angry</button>
+            <button data-mood="tired">😴 Tired</button>
+            <button data-mood="excited">🤩 Excited</button>
+        </div>
+        <div class="display">
+            <h2 id="mood-title">Your mood will appear here</h2>
+            <p id="quote">Select a mood to get a motivational quote</p>
+        </div>
+        <div class="custom-quote">
+            <h3>Add Your Own Quote</h3>
+            <input type="text" id="custom-quote-input" placeholder="Enter your custom quote">
+            <button id="save-quote">Save Quote</button>
+        </div>
+        <div class="share-section">
+            <h3>Share Your Mood</h3>
+            <button id="share-whatsapp">📱 WhatsApp</button>
+            <button id="share-twitter">🐦 Twitter</button>
+            <button id="copy-quote">📋 Copy</button>
+        </div>
+    </div>
+    <audio id="bg-music" loop></audio>
+    <script src="script.js"></script>
+</body>
+
+</html>

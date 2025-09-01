@@ -1,0 +1,112 @@
+/* Basic page layout & transitions */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  background: #f0f0f0;
+  transition: background 0.8s ease-in-out, color 0.5s ease-in-out;
+}
+
+.container {
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+h1 { font-size: 2.5rem; }
+
+/* Toggle / music controls styling */
+.theme-toggle, .music-controls {
+  margin: 15px 0;
+}
+
+.theme-toggle button, .music-controls button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #444;
+  color: white;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.music-controls input[type="range"] {
+  vertical-align: middle;
+  margin-left: 5px;
+}
+
+/* Mood buttons */
+.mood-buttons button {
+  margin: 10px;
+  padding: 12px 20px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+.mood-buttons button:hover { transform: scale(1.1); }
+
+/* Display area */
+.display {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.8);
+  transition: background 0.5s ease-in-out;
+}
+#mood-title { font-size: 1.8rem; margin-bottom: 10px; }
+#quote { font-style: italic; font-size: 1.2rem; }
+
+/* Custom quote & share styles */
+.custom-quote { margin-top: 30px; }
+.custom-quote input {
+  padding: 8px;
+  font-size: 1rem;
+  width: 70%;
+  margin-bottom: 10px;
+}
+.custom-quote button {
+  padding: 8px 15px;
+  border-radius: 5px;
+  background-color: #555;
+  color: white;
+  cursor: pointer;
+}
+
+.share-section { margin-top: 25px; }
+.share-section button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #0077cc;
+  color: white;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+.share-section button:hover { background-color: #005fa3; }
+
+/* fade-in animation used when mood/quote change */
+.fade-in { animation: fadeIn 0.6s ease-in-out; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Dark mode overrides */
+body.dark {
+  background: #121212;
+  color: #fff;
+}
+body.dark .display { background: rgba(40,40,40,0.8); }
+body.dark button { background-color: #333; color: white; }
+body.dark #toggle-theme { background-color: #444; }
+
+/* Mood gradient backgrounds (applied to body as a class) */
+body.happy { background: linear-gradient(135deg,#FFF59D,#FFD54F); }
+body.sad   { background: linear-gradient(135deg,#81D4FA,#4FC3F7); }
+body.angry { background: linear-gradient(135deg,#EF9A9A,#E57373); }
+body.tired { background: linear-gradient(135deg,#CFD8DC,#B0BEC5); }
+body.excited{ background: linear-gradient(135deg,#CE93D8,#BA68C8); }
